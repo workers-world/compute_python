@@ -1,0 +1,1656 @@
+{
+  "meta": {
+    "version": 1,
+    "nodeCount": 54,
+    "edgeCount": 145,
+    "languages": [
+      "bash",
+      "python"
+    ],
+    "scopes": [
+      {
+        "prefix": "",
+        "label": "",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "engine.py",
+      "name": "engine.py",
+      "kind": "file",
+      "path": "engine.py",
+      "span": "L1-L483",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "24eb1719253f0d1989ce28c3d786cb656c64fa9138f476b46df384bcbc8e3456",
+      "chars": 15504,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#_build_instruction",
+      "name": "_build_instruction",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L259-L315",
+      "signature": "def _build_instruction( state, current_price, highest, entry_price, sell_price, shares, cash, total_value, d, r, )",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "052b8fcd9f41d3ed6a81f6d8044a993380e9ddca9bd4cf03b15261631e853487",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#_idx_to_date",
+      "name": "_idx_to_date",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L318-L321",
+      "signature": "def _idx_to_date(dates: Optional[List], idx: int) -> Optional[str]",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "f807d205abb104a024adc635b103bd6a2e28887ef5192d7a5ec9d164dd41ebea",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#_slippage_ratio",
+      "name": "_slippage_ratio",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L13-L14",
+      "signature": "def _slippage_ratio(slippage_bps: float) -> float",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "15e836947ad044cf0050e3abf7a748e6fa7e614e213a3ea75a38283219bfbf4e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#compute_benchmark_curve",
+      "name": "compute_benchmark_curve",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L231-L256",
+      "signature": "def compute_benchmark_curve( closes: np.ndarray, dates: Optional[List], initial_shares: float, commission_rate: float = 0.0, bid_ask_spread: float = 0.0, slippage_bps: float = 0.0, ) -> List[dict]",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8abb83c797274b31fae0c16db767371d2abddd874d13f45ba15ae00984ec1146",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#compute_metrics",
+      "name": "compute_metrics",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L402-L482",
+      "signature": "def compute_metrics( final_shares: float, cash: float, final_price: float, initial_shares: float, initial_price: float, daily_returns: List[float], cycles: List[CycleDetail], min_cycles: int = 0, ) -> dict",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9a4e9f0c36cb779101b0753c3c3ae77f0b34dc63f59c0de92a71d67bb730d4e3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#compute_scenario_table",
+      "name": "compute_scenario_table",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L324-L399",
+      "signature": "def compute_scenario_table( current_price: float, current_shares: float, avg_cost: float, highest_since: float, d_values: list, r_values: list, sell_ratio: float = 0.2, sell_direction: str = \"drop\", max_sell_price: float | None = None, min_buy_price: float | None = None, commission_rate: float = 0.0001, bid_ask_spread: float = 0.004, slippage_bps: float = 0.0, ) -> list",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "90341a966e5464ee6df2bde68693dd57c7ca9adc6d926e3185e1bfc1ffa6b5b1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#execution_buy_price",
+      "name": "execution_buy_price",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L27-L34",
+      "signature": "def execution_buy_price( ref: float, commission_rate: float, bid_ask_spread: float, slippage_bps: float, ) -> float",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "21ac5e423608157cd71efdf5c8340cde4a2001f8377fd41fed8b0b1442cf0c74",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#execution_sell_price",
+      "name": "execution_sell_price",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L17-L24",
+      "signature": "def execution_sell_price( ref: float, commission_rate: float, bid_ask_spread: float, slippage_bps: float, ) -> float",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9fc6cfb7f3217fef38f3f8a995f6e744872971c0d5200330349885a4050e3f27",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#make_simulate_adapter",
+      "name": "make_simulate_adapter",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L37-L66",
+      "signature": "def make_simulate_adapter( lows: np.ndarray, dates: Optional[List], bid_ask_spread: float, )",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "afed73e5529cb58e3c5d9ab0c7a37f6358877a608b451f93f4da106e8a699542",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#make_simulate_adapter.adapter",
+      "name": "adapter",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L42-L64",
+      "signature": "def adapter( closes: np.ndarray, highs: np.ndarray, d: float, r: float, s: float, initial_shares: float = 1000.0, commission_rate: float = 0.0001, slippage_bps: float = 0.0, )",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6ca784128cb1df1e942ad7c2507d9ea60796e61ec39f06645daed10ba0d26331",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "engine.py#simulate",
+      "name": "simulate",
+      "kind": "function",
+      "path": "engine.py",
+      "span": "L69-L228",
+      "signature": "def simulate( closes: np.ndarray, highs: np.ndarray, lows: np.ndarray, d: float, r: float, s: float, initial_shares: float = 1000.0, commission_rate: float = 0.0001, bid_ask_spread: float = 0.004, slippage_bps: float = 0.0, dates: Optional[List] = None, ) -> Tuple[float, float, List[float], List[CycleDetail], dict, List[dict], List[dict]]",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ca8c8d1be27b08df2e53d19cdba4fba563d123e99278abcc9b62590aef65348b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py",
+      "name": "main.py",
+      "kind": "file",
+      "path": "main.py",
+      "span": "L1-L303",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "04171a81aafa0c2efeffbea3da3e14dec4f17ccc91378f9aa30031d3937e325a",
+      "chars": 7696,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#_bars_arrays",
+      "name": "_bars_arrays",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L79-L84",
+      "signature": "def _bars_arrays(bars)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "60a7cbac1c29a6005c5cb66369f70f2ae2f3fb54c60b6cc076e3d12e69ebbcc2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#_curve_points",
+      "name": "_curve_points",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L87-L88",
+      "signature": "def _curve_points(raw_curve)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "1a3454697269bbaaea5e875161f6b06a6787c050882a0345774f3e7909b79897",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#_sanitize_for_log",
+      "name": "_sanitize_for_log",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L14-L15",
+      "signature": "def _sanitize_for_log(value: object) -> str",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "26aff0c8c8b8280c7eb2eb43626b80ccef9b844d242da34639775044d9694fe0",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#advice_endpoint",
+      "name": "advice_endpoint",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L97-L126",
+      "signature": "async def advice_endpoint(req: AdviceRequest)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ea9b4cc2a876d87127d4968a928ceb67d0c3c00b2e39ea39ba6d5e2dd332ec93",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#health",
+      "name": "health",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L92-L93",
+      "signature": "async def health()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "bdb630b83ac185d17c366ab8aa4de27705429c1277e4d09726528e7d7b757eb9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#lifespan",
+      "name": "lifespan",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L51-L54",
+      "signature": "async def lifespan(app: FastAPI)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "98a95ee5bc4e7bc87d720897e2960ce876d595d26406cd6ecb87d0de7e5a4914",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#log_requests",
+      "name": "log_requests",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L61-L76",
+      "signature": "async def log_requests(request: Request, call_next)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e558a93f71ee3f7af2937a7fb8ca28f3860f21af5b5de37ca490113462c8cfaf",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#optimize_endpoint",
+      "name": "optimize_endpoint",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L195-L296",
+      "signature": "async def optimize_endpoint(req: OptimizeRequest)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fffe2c67706757805186dac6b2d3c6da1cfaefafafa72e4c77a873d7705c94e3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#scenario_table_endpoint",
+      "name": "scenario_table_endpoint",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L130-L147",
+      "signature": "async def scenario_table_endpoint(req: ScenarioTableRequest)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4c7fa9dfad217684b5f2277e545a861cc55602159fa682f3ac98570620d05222",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "main.py#simulate_endpoint",
+      "name": "simulate_endpoint",
+      "kind": "function",
+      "path": "main.py",
+      "span": "L151-L191",
+      "signature": "async def simulate_endpoint(req: SimulateRequest)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "38a99ef102090682b7388360dab786a17445bd3cf9cdfd345cef3b35c396b83c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py",
+      "name": "models.py",
+      "kind": "file",
+      "path": "models.py",
+      "span": "L1-L188",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "aebf93d85eebfb5463e5882a4fd99032ae68ffe3342142ad5a8e9c305a2c43a7",
+      "chars": 5633,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#AdviceRequest",
+      "name": "AdviceRequest",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L74-L85",
+      "signature": "class AdviceRequest(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9fa1583b65d0610b8766ee2bcbb43316f3406b1500a249569a94022d2e0d3614",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#Bar",
+      "name": "Bar",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L26-L31",
+      "signature": "class Bar(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3213c46e0e5364680968e36f5a0fa1239271b294151410b7c1791bfd39463a28",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#CycleDetail",
+      "name": "CycleDetail",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L101-L112",
+      "signature": "class CycleDetail(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9253e22f3a2ea5f692f80761214f4191ff1a352438e9ebcb736a7edd8988c753",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#EquityPoint",
+      "name": "EquityPoint",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L129-L131",
+      "signature": "class EquityPoint(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b2edc6266ad857678c0489016e0ec678422af87cb8ccd39b2bf3d967fb10ecc0",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#Objective",
+      "name": "Objective",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L10-L16",
+      "signature": "class Objective(str, Enum)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "283ae49969d4225d3b812bb191fc3463af6dac257743d6159df40a0f82ee8115",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#OptimizationMetrics",
+      "name": "OptimizationMetrics",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L115-L126",
+      "signature": "class OptimizationMetrics(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ddb332a31eeb9a9eecb167abff5fedd104ad5233d353beb0bbfa3b20884a2c2a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#OptimizeRequest",
+      "name": "OptimizeRequest",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L40-L55",
+      "signature": "class OptimizeRequest(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4f7f412f3d1a8720fd16913fcfd440a1b91bd7f91d18b26e22a5e5708aeb09d1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#OptimizeResult",
+      "name": "OptimizeResult",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L178-L187",
+      "signature": "class OptimizeResult(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "efcc40586f16f6cdcbcd854bf7e9fd9877ede92df5fb4e66aa454e0b4342bb38",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#OptimizerType",
+      "name": "OptimizerType",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L19-L21",
+      "signature": "class OptimizerType(str, Enum)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0e6d97eda64ed8cad722dc4879b30e1f51062c9a8485330de8d627c0fc148cff",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#ParamRange",
+      "name": "ParamRange",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L34-L37",
+      "signature": "class ParamRange(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6415f2edc77dabecabdca74db9948d2be8caff03e47e97ea871176f34041ff2d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#ScenarioTableRequest",
+      "name": "ScenarioTableRequest",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L58-L71",
+      "signature": "class ScenarioTableRequest(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d55c69eed2ae6220fb86edb37c3c9a58469afc4e3b0fc1cad5fb8eb5cb5a9599",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#SimulateRequest",
+      "name": "SimulateRequest",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L88-L96",
+      "signature": "class SimulateRequest(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3e8f8509cacdff3db3012e63279b04928b63b8fcafe6fc7d77e30aac13377693",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#SimulateResult",
+      "name": "SimulateResult",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L170-L175",
+      "signature": "class SimulateResult(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "804926fe6781c1fce592c941a0efc3c7fe1c5a403a24fcf5a59a10ab809f63fc",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#SurfaceData",
+      "name": "SurfaceData",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L134-L137",
+      "signature": "class SurfaceData(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8d102ddbf041f95398aa82c96d1902ee4f355bcb433d2a8a53ef03daf630df7a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#TradeInstruction",
+      "name": "TradeInstruction",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L156-L167",
+      "signature": "class TradeInstruction(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "49fa4da6a1feb652e48e824726fd093bbad39ebba0f037f79d430642e105f826",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#WfoReport",
+      "name": "WfoReport",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L150-L153",
+      "signature": "class WfoReport(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0584ce61c022417c50c7d827d8a821240e1b7f5b2bb68ad1cce8d41a004ea415",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "models.py#WfoWindow",
+      "name": "WfoWindow",
+      "kind": "class",
+      "path": "models.py",
+      "span": "L140-L147",
+      "signature": "class WfoWindow(BaseModel)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fafc988bdea5a675b8909c20f77d4958514edd17e598ca2e8a8b6814e0fa7ac0",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py",
+      "name": "optimizer.py",
+      "kind": "file",
+      "path": "optimizer.py",
+      "span": "L1-L321",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e4bf60e1f7bdcc90ea8d33de91e17abff598feab4af014d50a1b29a11ac0da80",
+      "chars": 8375,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#_build_grid",
+      "name": "_build_grid",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L19-L25",
+      "signature": "def _build_grid(param: ParamRange) -> list",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "c4d36abdf9fd72759b0682e0b93e366fead03b27749632bec579c1269ce8db31",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#_objective_value",
+      "name": "_objective_value",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L28-L47",
+      "signature": "def _objective_value(metrics: dict, objective: Objective, min_cycles: int = 0) -> float",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "0d7f319098abcd7f0ed518c429df1799238445b8bb2f5c85b2b5da9d2ff323cd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#_run_simulation",
+      "name": "_run_simulation",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L50-L78",
+      "signature": "def _run_simulation( simulate_fn: Callable, closes: np.ndarray, highs: np.ndarray, d: float, r: float, s: float, initial_shares: float, commission_rate: float, slippage_bps: float, min_cycles: int, )",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "fbc2209791891b74a37dec1af97bab6774ca2a62ac8fc2a9da0ccbd2c53757a3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#grid_search",
+      "name": "grid_search",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L81-L149",
+      "signature": "def grid_search( simulate_fn: Callable, closes: np.ndarray, highs: np.ndarray, param_d: ParamRange, param_r: ParamRange, param_s: ParamRange | None, sell_ratio: float, initial_shares: float, commission_rate: float, slippage_bps: float, objective: Objective, parallel: bool = False, min_cycles: int = 0, ) -> tuple[dict, dict, list, list, list]",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "482f100a91f6caa9dee265c49e3d22f65ef01487e38fea33fed24a4952f76430",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#grid_search._eval_one",
+      "name": "_eval_one",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L110-L124",
+      "signature": "def _eval_one(di, ri, si)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6fd0d5dc0b0c44d8f5c315a49c1a9674f25243e65ddcd2fdd5135b4b79befb75",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#optimize",
+      "name": "optimize",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L245-L320",
+      "signature": "def optimize( simulate_fn, closes, highs, param_d, param_r, param_s, sell_ratio, initial_shares, commission_rate, slippage_bps, objective, optimizer_type, n_trials=200, parallel=False, min_cycles=0, )",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "913ea8076817e60b7a95a16597f6928aaabb4f565bd2f6274f5e4da03d57dfed",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#tpe_search",
+      "name": "tpe_search",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L152-L242",
+      "signature": "def tpe_search( simulate_fn: Callable, closes: np.ndarray, highs: np.ndarray, param_d: ParamRange, param_r: ParamRange, param_s: ParamRange | None, sell_ratio: float, initial_shares: float, commission_rate: float, slippage_bps: float, objective: Objective, n_trials: int = 200, parallel: bool = False, min_cycles: int = 0, ) -> tuple[dict, dict, list, list, list]",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9e1e9837d58e3a30a4e7f14f6e3d6b6ee6bae7750e10b7a96c1ba917d349739b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "optimizer.py#tpe_search._objective",
+      "name": "_objective",
+      "kind": "function",
+      "path": "optimizer.py",
+      "span": "L171-L191",
+      "signature": "def _objective(trial)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "123b471205521f144e868fd3c2673072d33046e215a995be03be23952a43a99e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "start.sh",
+      "name": "start.sh",
+      "kind": "file",
+      "path": "start.sh",
+      "span": "L1-L14",
+      "signature": null,
+      "exported": true,
+      "origin": "generic",
+      "body_hash": "52a1fa0eaf76cfd3ad53bed08321253476cca14dbba63df78f5a8b159bc0f79d",
+      "chars": 272,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "wfo.py",
+      "name": "wfo.py",
+      "kind": "file",
+      "path": "wfo.py",
+      "span": "L1-L168",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "68dce087346e32c333c2dae20d614d4cbe00bd99f5069666622f8cd49899f928",
+      "chars": 4815,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "wfo.py#_avg_metric",
+      "name": "_avg_metric",
+      "kind": "function",
+      "path": "wfo.py",
+      "span": "L8-L12",
+      "signature": "def _avg_metric(values: list) -> float | None",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "127a1c449ef814293cd4689ec849423df4c21aeaed68c4a4db20a51e34917991",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "wfo.py#walk_forward",
+      "name": "walk_forward",
+      "kind": "function",
+      "path": "wfo.py",
+      "span": "L15-L167",
+      "signature": "def walk_forward( simulate_fn, closes: np.ndarray, highs: np.ndarray, lows: np.ndarray, dates: list, param_d: ParamRange, param_r: ParamRange, param_s: ParamRange | None, sell_ratio: float, initial_shares: float, commission_rate: float, bid_ask_spread: float, slippage_bps: float, objective: Objective, n_windows: int = 4, n_trials: int = 100, parallel: bool = False, min_cycles: int = 0, ) -> WfoReport",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "35b9b7bc3e425e5f7422cb557b83ae97f839a104ab7bfc19d57c08f1b04caf46",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "engine.py",
+      "target": "engine.py#_build_instruction",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#_idx_to_date",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#_slippage_ratio",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#compute_benchmark_curve",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#compute_metrics",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#compute_scenario_table",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#execution_buy_price",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#execution_sell_price",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#make_simulate_adapter",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "engine.py#simulate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "math",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "models",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py",
+      "target": "typing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#compute_benchmark_curve",
+      "target": "engine.py#_idx_to_date",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#compute_benchmark_curve",
+      "target": "engine.py#execution_buy_price",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#compute_scenario_table",
+      "target": "engine.py#execution_buy_price",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#compute_scenario_table",
+      "target": "engine.py#execution_sell_price",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#execution_buy_price",
+      "target": "engine.py#_slippage_ratio",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#execution_sell_price",
+      "target": "engine.py#_slippage_ratio",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#make_simulate_adapter",
+      "target": "engine.py#make_simulate_adapter.adapter",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#make_simulate_adapter.adapter",
+      "target": "engine.py#simulate",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#simulate",
+      "target": "engine.py#_build_instruction",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#simulate",
+      "target": "engine.py#_idx_to_date",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#simulate",
+      "target": "engine.py#compute_benchmark_curve",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#simulate",
+      "target": "engine.py#execution_buy_price",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#simulate",
+      "target": "engine.py#execution_sell_price",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "engine.py#simulate",
+      "target": "models.py#CycleDetail",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#_bars_arrays",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#_curve_points",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#_sanitize_for_log",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#advice_endpoint",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#health",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#lifespan",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#log_requests",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#optimize_endpoint",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#scenario_table_endpoint",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "main.py#simulate_endpoint",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "contextlib",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "engine",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "fastapi",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "models",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "optimizer",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "re",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "uvicorn",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py",
+      "target": "wfo",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py#_curve_points",
+      "target": "models.py#EquityPoint",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#advice_endpoint",
+      "target": "engine.py#_build_instruction",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "engine.py#compute_metrics",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "engine.py#make_simulate_adapter",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "engine.py#simulate",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "main.py#_bars_arrays",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "main.py#_curve_points",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "main.py#_sanitize_for_log",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "models.py#OptimizationMetrics",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "models.py#OptimizeResult",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "models.py#SurfaceData",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "optimizer.py#optimize",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#optimize_endpoint",
+      "target": "wfo.py#walk_forward",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#scenario_table_endpoint",
+      "target": "engine.py#compute_scenario_table",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "engine.py#compute_metrics",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "engine.py#simulate",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "main.py#_bars_arrays",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "main.py#_curve_points",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "models.py#OptimizationMetrics",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "models.py#SimulateResult",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "main.py#simulate_endpoint",
+      "target": "models.py#TradeInstruction",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#AdviceRequest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#Bar",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#CycleDetail",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#EquityPoint",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#Objective",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#OptimizationMetrics",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#OptimizeRequest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#OptimizeResult",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#OptimizerType",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#ParamRange",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#ScenarioTableRequest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#SimulateRequest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#SimulateResult",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#SurfaceData",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#TradeInstruction",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#WfoReport",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "models.py#WfoWindow",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "datetime",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "enum",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "pydantic",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py",
+      "target": "typing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "models.py#AdviceRequest",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#Bar",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#CycleDetail",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#EquityPoint",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#Objective",
+      "target": "Enum",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#Objective",
+      "target": "str",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#OptimizationMetrics",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#OptimizeRequest",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#OptimizeResult",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#OptimizerType",
+      "target": "Enum",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#OptimizerType",
+      "target": "str",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#ParamRange",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#ScenarioTableRequest",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#SimulateRequest",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#SimulateResult",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#SurfaceData",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#TradeInstruction",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#WfoReport",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "models.py#WfoWindow",
+      "target": "BaseModel",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optimizer.py#_build_grid",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optimizer.py#_objective_value",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optimizer.py#_run_simulation",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optimizer.py#grid_search",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optimizer.py#optimize",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optimizer.py#tpe_search",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "engine",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "joblib",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "math",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "models",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "optuna",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py",
+      "target": "typing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#_run_simulation",
+      "target": "engine.py#compute_metrics",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "optimizer.py#grid_search",
+      "target": "optimizer.py#_build_grid",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#grid_search",
+      "target": "optimizer.py#grid_search._eval_one",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#grid_search",
+      "target": "optimizer.py#grid_search._eval_one",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#grid_search._eval_one",
+      "target": "optimizer.py#_objective_value",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#grid_search._eval_one",
+      "target": "optimizer.py#_run_simulation",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#optimize",
+      "target": "optimizer.py#grid_search",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#optimize",
+      "target": "optimizer.py#tpe_search",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#tpe_search",
+      "target": "optimizer.py#_build_grid",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#tpe_search",
+      "target": "optimizer.py#_run_simulation",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#tpe_search",
+      "target": "optimizer.py#tpe_search._objective",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#tpe_search._objective",
+      "target": "optimizer.py#_objective_value",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "optimizer.py#tpe_search._objective",
+      "target": "optimizer.py#_run_simulation",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wfo.py",
+      "target": "wfo.py#_avg_metric",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wfo.py",
+      "target": "wfo.py#walk_forward",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wfo.py",
+      "target": "engine",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wfo.py",
+      "target": "models",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wfo.py",
+      "target": "optimizer",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "wfo.py#walk_forward",
+      "target": "engine.py#compute_metrics",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "wfo.py#walk_forward",
+      "target": "engine.py#make_simulate_adapter",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "wfo.py#walk_forward",
+      "target": "models.py#WfoReport",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "wfo.py#walk_forward",
+      "target": "models.py#WfoWindow",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "wfo.py#walk_forward",
+      "target": "optimizer.py#tpe_search",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "wfo.py#walk_forward",
+      "target": "wfo.py#_avg_metric",
+      "relation": "calls",
+      "confidence": "extracted"
+    }
+  ]
+}
