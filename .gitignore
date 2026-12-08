@@ -1,4 +1,5 @@
 venv/
+.venv-ta/
 __pycache__/
 *.pyc
 *.log

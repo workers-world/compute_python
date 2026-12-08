@@ -9,6 +9,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY main.py engine.py models.py optimizer.py wfo.py ./
+COPY indicators ./indicators
 
 EXPOSE 8000
 
