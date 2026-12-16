@@ -4,3 +4,5 @@ optuna>=4.0.0
 numpy>=2.0.0
 pydantic>=2.0.0
 joblib>=1.4.0
+pandas>=2.0.0
+pandas-ta-classic>=0.9.0

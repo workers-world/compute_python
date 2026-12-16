@@ -36,6 +36,7 @@ from models import (
     SurfaceData,
     TradeInstruction,
 )
+from indicators.routes import router as indicators_router
 from optimizer import optimize
 from wfo import walk_forward
 
@@ -54,7 +55,8 @@ async def lifespan(app: FastAPI):
     logger.info("strategy-optimizer stopped")
 
 
-app = FastAPI(title="Strategy Optimizer", version="1.1.0", lifespan=lifespan)
+app = FastAPI(title="Strategy Optimizer", version="1.2.0", lifespan=lifespan)
+app.include_router(indicators_router, prefix="/api")
 
 
 @app.middleware("http")
